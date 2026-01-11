@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE NERVOUS INTERFACE</title>
+   
+</head>
+<body>
+    <div class="cursor"></div>
+
+    <!-- PAGE 1: FIRST CONTACT -->
+    <div class="page active" id="page1">
+        <h1>THE NERVOUS INTERFACE</h1>
+        <div class="breathing-circle"></div>
+        <p>This is not a normal website.</p>
+        <p>It watches. It reacts. It feels your presence.</p>
+        <p>How you move, how long you stay, where you look—</p>
+        <p>It all matters here.</p>
+        <button onclick="goToPage(2)"><span>CONTINUE</span></button>
+    </div>
+
+    <!-- PAGE 2: REACTIONS -->
+    <div class="page" id="page2">
+        <h1>REACTIONS</h1>
+        <div class="status-text" id="status">Observing your movements...</div>
+        <div class="reaction-zone" id="zone">
+            <div class="heartbeat" id="heart">♥</div>
+        </div>
+        <div class="helper-text">
+            Move your cursor quickly to make it nervous.<br>
+            Stay still and it will worry.<br>
+            Get close to the edges and watch it panic.
+        </div>
+        <div class="next-page" onclick="goToPage(3)">→ Continue to meaning</div>
+    </div>
+
+    <!-- PAGE 3: MEANING -->
+    <div class="page" id="page3">
+        <div class="meaning-content">
+            <h1>MEANING</h1>
+            <p>Every interface is a conversation.</p>
+            <p>Most websites don't listen. They wait for clicks, for commands, for control.</p>
+            <p>But what if a website could feel? What if it noticed when you were rushed, anxious, or uncertain?</p>
+            <p>You just experienced a digital entity that perceives your behavior as emotion. A nervous system made of code.</p>
+            <div class="final-pulse"></div>
+        </div>
+    </div>
+
+   <script src="./main.js"></script>
+</body>
+</html>
